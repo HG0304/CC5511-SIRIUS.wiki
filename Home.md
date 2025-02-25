@@ -1,4 +1,4 @@
-# Uber Domestico
+# Sirius
 
 O aplicativo conecta clientes a prestadores de serviços de forma eficiente. O cliente solicita um serviço, fornecendo detalhes e fotos, e o sistema encaminha a solicitação para prestadores próximos. Após a aceitação, o prestador chega ao local, envia fotos e vídeos iniciais para documentar o estado do local e realiza o serviço. Ao final, fotos e vídeos finais são enviados para comprovar a conclusão. O sistema verifica se o serviço foi bem-sucedido e, em caso de falha, avalia a reclamação com base nas evidências enviadas. Se válida, o serviço é cancelado, o valor é estornado e uma indenização é aplicada. Caso o serviço seja bem-sucedido, o pagamento é enviado ao prestador e o processo é finalizado com a confirmação no sistema.  
 
