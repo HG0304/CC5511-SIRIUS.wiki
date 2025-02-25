@@ -1,50 +1,54 @@
-Welcome to the CC5511-ENG-DE-SOFTWARE wiki!
+# Uber Domestico
 
+O aplicativo conecta clientes a prestadores de serviços de forma eficiente. O cliente solicita um serviço, fornecendo detalhes e fotos, e o sistema encaminha a solicitação para prestadores próximos. Após a aceitação, o prestador chega ao local, envia fotos e vídeos iniciais para documentar o estado do local e realiza o serviço. Ao final, fotos e vídeos finais são enviados para comprovar a conclusão. O sistema verifica se o serviço foi bem-sucedido e, em caso de falha, avalia a reclamação com base nas evidências enviadas. Se válida, o serviço é cancelado, o valor é estornado e uma indenização é aplicada. Caso o serviço seja bem-sucedido, o pagamento é enviado ao prestador e o processo é finalizado com a confirmação no sistema.  
+
+
+***
 
 # Cadastro de Clientes:
 ![Cadastro_Cliente](https://github.com/HG0304/CC5511-ENG-DE-SOFTWARE/blob/main/Fluxogramas/Cadastro_cliente.png)
 
 
-| **Nome da Tarefa**      | **Preenchimento dos Dados**                                                   |  
-|-------------------------|-------------------------------------------------------------------------------|  
-| **Dados de Entrada**    | Dados pessoais do cliente (nome, CPF, endereço, etc.).                        |  
-| **Detalhamento**        | O cliente preenche os campos obrigatórios no formulário de cadastro.          |  
-| **Dados de Saída**      | Dados preenchidos e enviados para processamento.                              |  
+| **Nome da Tarefa**      | **Preenchimento dos Dados**                                                       |  
+|-------------------------|-----------------------------------------------------------------------------------|  
+| **Dados de Entrada**    | Dados pessoais do cliente (nome, CPF, endereço, etc.).                            |  
+| **Detalhamento**        | O cliente preenche os campos obrigatórios no formulário de cadastro.              |  
+| **Dados de Saída**      | Dados preenchidos e enviados para processamento.                                  |  
 
-| **Nome da Tarefa**      | **Processamento dos Dados**                                                   |  
-|-------------------------|-------------------------------------------------------------------------------|  
-| **Dados de Entrada**    | Dados preenchidos pelo cliente.                                               |  
-| **Detalhamento**        | O sistema verifica a validade e a integridade dos dados fornecidos.           |  
-| **Dados de Saída**      | Dados validados ou identificação de inconsistências.                          |  
+| **Nome da Tarefa**      | **Processamento dos Dados**                                                       |  
+|-------------------------|-----------------------------------------------------------------------------------|  
+| **Dados de Entrada**    | Dados preenchidos pelo cliente.                                                   |  
+| **Detalhamento**        | O sistema verifica a validade e a integridade dos dados fornecidos.               |  
+| **Dados de Saída**      | Dados validados ou identificação de inconsistências.                              |  
 
-| **Nome da Tarefa**      | **Dados Possíveis?**                                                          |  
-|-------------------------|-------------------------------------------------------------------------------|  
-| **Dados de Entrada**    | Dados validados pelo sistema.                                                 |  
+| **Nome da Tarefa**      | **Dados Possíveis?**                                                              |  
+|-------------------------|-----------------------------------------------------------------------------------|  
+| **Dados de Entrada**    | Dados validados pelo sistema.                                                     |  
 | **Detalhamento**        | O sistema verifica se os dados são únicos e válidos (não repetidos ou inválidos). |  
-| **Dados de Saída**      | Decisão: dados válidos (Sim) ou inválidos/repetidos (Não).                    |  
+| **Dados de Saída**      | Decisão: dados válidos (Sim) ou inválidos/repetidos (Não).                        |  
 
-| **Nome da Tarefa**      | **Mensagem de Dados Repetidos ou Inválidos**                                  |  
-|-------------------------|-------------------------------------------------------------------------------|  
-| **Dados de Entrada**    | Dados identificados como repetidos ou inválidos.                              |  
-| **Detalhamento**        | O sistema exibe uma mensagem informando que os dados são repetidos ou inválidos. |  
-| **Dados de Saída**      | Cliente notificado para corrigir os dados.                                    |  
+| **Nome da Tarefa**      | **Mensagem de Dados Repetidos ou Inválidos**                                      |  
+|-------------------------|-------------------------------------------------------------------------------    |  
+| **Dados de Entrada**    | Dados identificados como repetidos ou inválidos.                                  |  
+| **Detalhamento**        | O sistema exibe uma mensagem informando que os dados são repetidos ou inválidos.  |  
+| **Dados de Saída**      | Cliente notificado para corrigir os dados.                                        |  
 
-| **Nome da Tarefa**      | **Possui Antecedentes Criminais?**                                            |  
-|-------------------------|-------------------------------------------------------------------------------|  
-| **Dados de Entrada**    | Dados validados e verificados como únicos.                                    |  
-| **Detalhamento**        | O sistema verifica se o cliente possui antecedentes criminais.                |  
-| **Dados de Saída**      | Decisão: cliente com antecedentes (Sim) ou sem antecedentes (Não).            |  
+| **Nome da Tarefa**      | **Possui Antecedentes Criminais?**                                                |  
+|-------------------------|-------------------------------------------------------------------------------    |  
+| **Dados de Entrada**    | Dados validados e verificados como únicos.                                        |  
+| **Detalhamento**        | O sistema verifica se o cliente possui antecedentes criminais.                    |  
+| **Dados de Saída**      | Decisão: cliente com antecedentes (Sim) ou sem antecedentes (Não).                |  
 
-| **Nome da Tarefa**      | **Mensagem de Cadastro Não Permitido**                                        |  
-|-------------------------|-------------------------------------------------------------------------------|  
-| **Dados de Entrada**    | Cliente identificado com antecedentes criminais.                              |  
-| **Detalhamento**        | O sistema exibe uma mensagem informando que o cadastro não pode ser realizado. |  
-| **Dados de Saída**      | Cliente notificado sobre a impossibilidade de cadastro.                       |  
+| **Nome da Tarefa**      | **Mensagem de Cadastro Não Permitido**                                            |  
+|-------------------------|-----------------------------------------------------------------------------------|  
+| **Dados de Entrada**    | Cliente identificado com antecedentes criminais.                                  |  
+| **Detalhamento**        | O sistema exibe uma mensagem informando que o cadastro não pode ser realizado.    |  
+| **Dados de Saída**      | Cliente notificado sobre a impossibilidade de cadastro.                           |  
 
-| **Nome da Tarefa**      | **Armazenamento de Clientes Inaptos**                                         |  
-|-------------------------|-------------------------------------------------------------------------------|  
-| **Dados de Entrada**    | Dados do cliente com antecedentes criminais.                                  |  
-| **Detalhamento**        | O sistema armazena os dados do cliente em um banco de dados de inaptos.       |  
+| **Nome da Tarefa**      | **Armazenamento de Clientes Inaptos**                                             |  
+|-------------------------|-------------------------------------------------------------------------------    |  
+| **Dados de Entrada**    | Dados do cliente com antecedentes criminais.                                      |  
+| **Detalhamento**        | O sistema armazena os dados do cliente em um banco de dados de inaptos.           |  
 | **Dados de Saída**      | Dados do cliente armazenados no banco de inaptos.                             |  
 
 | **Nome da Tarefa**      | **Armazenamento de Clientes Aprovados**                                       |  
@@ -64,6 +68,8 @@ Welcome to the CC5511-ENG-DE-SOFTWARE wiki!
 | **Dados de Entrada**    | Processo de cadastro concluído.                                               |  
 | **Detalhamento**        | O sistema encerra o fluxo de cadastro.                                        |  
 | **Dados de Saída**      | Fluxo finalizado.                                                             |  
+
+***
 
 
 # Cadastro de Prestadores:
@@ -129,6 +135,10 @@ Welcome to the CC5511-ENG-DE-SOFTWARE wiki!
 | **Dados de Entrada**    | Dados do prestador apto para o serviço selecionado.                           |  
 | **Detalhamento**        | O sistema armazena os dados do prestador no banco de dados de aprovados.      |  
 | **Dados de Saída**      | Dados do prestador armazenados no banco de aprovados.                         |  
+
+***
+
+
 # Solicitação de Serviço:
 ![](https://github.com/HG0304/CC5511-ENG-DE-SOFTWARE/blob/main/Fluxogramas/Solicitacao_de_servico.png)
 | **Nome da Tarefa**      | **Login**                                                                     |  
@@ -208,6 +218,10 @@ Welcome to the CC5511-ENG-DE-SOFTWARE wiki!
 | **Dados de Entrada**    | Confirmação de conclusão do serviço.                                          |  
 | **Detalhamento**        | O sistema registra o término do processo e encerra o fluxo e iniciasse o próximo.                   |  
 | **Dados de Saída**      | Processo finalizado e inicio do próximo fluxograma.                                      |  
+
+***
+
+
 # Prestação de Serviços:
 ![](https://github.com/HG0304/CC5511-ENG-DE-SOFTWARE/blob/main/Fluxogramas/Prestacao_de_servico.png)
 
