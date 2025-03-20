@@ -288,7 +288,7 @@ O aplicativo conecta clientes a prestadores de serviços de forma eficiente. O c
 | **Nome da Tarefa**      | **Verificação da Reclamação**                                                 |  
 |-------------------------|-------------------------------------------------------------------------------|  
 | **Dados de Entrada**    | Fotos, vídeos e descrição da falha.                                           |  
-| **Detalhamento**        | O sistema verifica a validade da reclamação com base nas evidências enviadas.  |  
+| **Detalhamento**        | Um ser Humano verifica a validade da reclamação com base nas evidências enviadas.  |  
 | **Dados de Saída**      | Decisão: reclamação válida (Sim) ou inválida (Não).                           |  
 
 | **Nome da Tarefa**      | **Cancelamento do Serviço, Estorno do Valor e Indenização**                   |  
