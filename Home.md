@@ -140,7 +140,7 @@ O aplicativo conecta clientes a prestadores de serviços de forma eficiente. O c
 
 
 # Solicitação de Serviço:
-![](https://github.com/HG0304/CC5511-ENG-DE-SOFTWARE/blob/main/Fluxogramas/Solicitacao_de_servico.png)
+![](https://github.com/HG0304/CC5511-SIRIUS/blob/main/Fluxogramas/Solicitacao_de_servico.png)
 | **Nome da Tarefa**      | **Login**                                                                     |  
 |-------------------------|-------------------------------------------------------------------------------|  
 | **Dados de Entrada**    | Credenciais do cliente (e-mail, senha).                                       |  
