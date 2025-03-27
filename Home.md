@@ -8,6 +8,31 @@ O aplicativo conecta clientes a prestadores de serviços de forma eficiente. O c
 # Cadastro de Clientes:
 ![Cadastro_Cliente](https://github.com/HG0304/CC5511-ENG-DE-SOFTWARE/blob/main/Fluxogramas/Cadastro_cliente.png)
 
+| **Nome da Tarefa**                 | **Prenchimento do número de celular**                                                   |
+|------------------------------------|-------------------------------------------------------------------------------|
+| **Dados de Entrada**               | Número de celular informado pelo cliente.                                     |
+| **Detalhamento**                    | O cliente preenche o campo com seu número de celular no formulário de cadastro. |
+| **Dados de Saída**                  | Número de celular armazenado para envio de SMS de confirmação.                 |
+
+| **Nome da Tarefa**                 | **Enviar confirmação de número por SMS**                                     |
+|------------------------------------|-------------------------------------------------------------------------------|
+| **Dados de Entrada**               | Número de celular informado pelo cliente.                                     |
+| **Detalhamento**                    | O sistema gera e envia um código de confirmação via SMS para o número cadastrado. |
+| **Dados de Saída**                  | Código de confirmação enviado ao cliente.                                     |
+
+| **Nome da Tarefa**                 | **Cola o SMS recebido**                                                       |
+|------------------------------------|-------------------------------------------------------------------------------|
+| **Dados de Entrada**               | Código de confirmação recebido via SMS.                                      |
+| **Detalhamento**                    | O cliente insere o código recebido no campo correspondente no formulário.    |
+| **Dados de Saída**                  | Código preenchido e pronto para validação.                                   |
+
+| **Nome da Tarefa**                 | **Número confirmado?**                                                        |
+|------------------------------------|-------------------------------------------------------------------------------|
+| **Dados de Entrada**               | Código inserido pelo cliente e código enviado pelo sistema.                   |
+| **Detalhamento**                    | O sistema verifica se o código inserido corresponde ao código enviado.        |
+| **Dados de Saída**                  | - Se correto: Prenchimento dos dados.                        |
+|                                    | - Se incorreto: Prenchimento do número de celular.             |
+
 
 | **Nome da Tarefa**      | **Preenchimento dos Dados**                                                       |  
 |-------------------------|-----------------------------------------------------------------------------------|  
@@ -75,6 +100,30 @@ O aplicativo conecta clientes a prestadores de serviços de forma eficiente. O c
 # Cadastro de Prestadores:
 ![](https://github.com/HG0304/CC5511-ENG-DE-SOFTWARE/blob/main/Fluxogramas/Cadastro_prestadores.png)
 
+| **Nome da Tarefa**                 | **Prenchimento do número de celular**                                                   |
+|------------------------------------|-------------------------------------------------------------------------------|
+| **Dados de Entrada**               | Número de celular informado pelo prestador.                                     |
+| **Detalhamento**                    | O prestador preenche o campo com seu número de celular no formulário de cadastro. |
+| **Dados de Saída**                  | Número de celular armazenado para envio de SMS de confirmação.                 |
+
+| **Nome da Tarefa**                 | **Enviar confirmação de número por SMS**                                     |
+|------------------------------------|-------------------------------------------------------------------------------|
+| **Dados de Entrada**               | Número de celular informado pelo prestador.                                     |
+| **Detalhamento**                    | O sistema gera e envia um código de confirmação via SMS para o número cadastrado. |
+| **Dados de Saída**                  | Código de confirmação enviado ao prestador.                                     |
+
+| **Nome da Tarefa**                 | **Cola o SMS recebido**                                                       |
+|------------------------------------|-------------------------------------------------------------------------------|
+| **Dados de Entrada**               | Código de confirmação recebido via SMS.                                      |
+| **Detalhamento**                    | O prestador insere o código recebido no campo correspondente no formulário.    |
+| **Dados de Saída**                  | Código preenchido e pronto para validação.                                   |
+
+| **Nome da Tarefa**                 | **Número confirmado?**                                                        |
+|------------------------------------|-------------------------------------------------------------------------------|
+| **Dados de Entrada**               | Código inserido pelo prestador e código enviado pelo sistema.                   |
+| **Detalhamento**                    | O sistema verifica se o código inserido corresponde ao código enviado.        |
+| **Dados de Saída**                  | - Se correto: Prenchimento dos dados.                        |
+|                                    | - Se incorreto: Prenchimento do número de celular.             |
 
 | **Nome da Tarefa**      | **Preenchimento dos Dados e Envio da Área de Atuação e Documentos**            |  
 |-------------------------|-------------------------------------------------------------------------------|  
