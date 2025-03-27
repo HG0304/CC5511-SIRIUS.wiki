@@ -41,7 +41,7 @@ A técnica mais adequada é a **entrevista semiestruturada** com os usuários e 
 - Interface para envio de evidências (fotos e vídeos) no início e final do serviço.
 - Mecanismo de verificação do sucesso do serviço e avaliação de reclamações com base nas evidências.
 - Processamento financeiro: liberação de pagamento para prestadores, cancelamento do serviço, estorno e aplicação de indenização conforme necessário.
-- **ADICIONAR O CHAT!!!!!!!!!**
+- Chat entre cliente e prestador para alinhamento de serviço e valor do serviço.
 
 ---
 
