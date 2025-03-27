@@ -250,6 +250,13 @@ O aplicativo conecta clientes a prestadores de serviços de forma eficiente. O c
 | **Detalhamento**        | Cliente e prestador discutem valores e condições do serviço.                  |  
 | **Dados de Saída**      | Valor acordado ou impasse.                                                    |  
 
+| **Nome da Tarefa**      | **Confirmação de Valor e Envio do Pagamento**                                  |  
+|-------------------------|-------------------------------------------------------------------------------|  
+| **Dados de Entrada**    | Valor acordado na negociação.                                                 |  
+| **Detalhamento**        | O cliente confirma o valor e realiza o pagamento ao prestador.               |  
+| **Dados de Saída**      | Comprovante de pagamento ou necessidade de ajuste no valor.                   |  
+
+
 | **Nome da Tarefa**      | **Confirmação de Pagamento**                                                  |  
 |-------------------------|-------------------------------------------------------------------------------|  
 | **Dados de Entrada**    | Método de pagamento do cliente.                                               |  
