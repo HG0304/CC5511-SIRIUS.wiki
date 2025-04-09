@@ -76,14 +76,15 @@ A técnica mais adequada é a **entrevista semiestruturada** com os usuários e 
 
 ## 6. Regras de Negócio
 
-- **Verificação de Prestadores:** Apenas prestadores cadastrados e verificados poderão aceitar solicitações.
+- **Verificação de Prestadores e Clientes:** Apenas prestadores e clientes cadastrados e verificados poderão aceitar solicitações.
+- **Encaminhamento de Solicitações:** As solicitações devem ser enviadas apenas para prestadores próximos, utilizando informações de localização geográfica.
 - **Cancelamento e Reclamações:** Clientes e prestadores poderão cancelar a solicitação ou abrir reclamação somente quando evidências comprovem o não cumprimento do serviço ou inconsistência.
 - **Procedimento em Caso de Falha:** Se o serviço for considerado falho com base nas evidências (fotos/vídeos), o sistema deverá:
   - Cancelar o serviço.
   - Realizar o estorno do valor.
   - Aplicar a indenização devida.
 - **Liberação de Pagamento:** O pagamento ao prestador só será liberado após a validação de que o serviço foi realizado com sucesso.
-- **Encaminhamento de Solicitações:** As solicitações devem ser enviadas apenas para prestadores próximos, utilizando informações de localização geográfica.
+
 
 ---
 
