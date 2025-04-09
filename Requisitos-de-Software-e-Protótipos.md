@@ -67,7 +67,7 @@ A técnica mais adequada é a **entrevista semiestruturada** com os usuários e 
   - Integração com APIs de geolocalização e de sistemas de pagamento.
   - Comunicação com outros sistemas necessários ao projeto.
 
-- **Operacionais:**  
+- **Operacional:**  
   - Monitoramento contínuo do sistema.
   - Planos de backup e manutenção.
   - Suporte para atualizações sem interrupções significativas.
