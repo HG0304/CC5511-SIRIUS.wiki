@@ -190,11 +190,11 @@ O aplicativo conecta clientes a prestadores de serviços de forma eficiente. O c
 
 # Solicitação de Serviço:
 ![](https://github.com/HG0304/CC5511-SIRIUS/blob/main/Fluxogramas/Solicitacao_de_servico.png)
-| **Nome da Tarefa**      | **Login**                                                                     |  
+| **Nome da Tarefa**      | **Prestador fica disponível para aceitar serviços**                                                                     |  
 |-------------------------|-------------------------------------------------------------------------------|  
-| **Dados de Entrada**    | Credenciais do cliente (e-mail, senha).                                       |  
-| **Detalhamento**        | O cliente insere seus dados para autenticação no sistema.                     |  
-| **Dados de Saída**      | Acesso concedido ao sistema.                                                  |  
+| **Dados de Entrada**    | Informação que o prestador esta disponível.                                       |  
+| **Detalhamento**        | O prestador clica no botão de iniciar trabalho para estar disponível para trabalhar.                     |  
+| **Dados de Saída**      | Informação de trabalhador disponível.                                                  |  
 
 | **Nome da Tarefa**      | **Seleção do Serviço**                                                        |  
 |-------------------------|-------------------------------------------------------------------------------|  
