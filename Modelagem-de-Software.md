@@ -87,3 +87,90 @@
 - **Fluxo Principal:**
   1. O cliente avalia o prestador com base na qualidade do serviço.
   2. O sistema armazena a avaliação e atualiza a reputação do prestador.
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Diagrama de Classes do Sistema
+
+A seguir, o diagrama de classes do domínio exibido via Mermaid:
+
+```mermaid
+classDiagram
+    class Cliente {
+      + int id
+      + string nome
+      + string sobrenome
+      + string cpf
+      + string "data de nascimento"
+      + string RG
+      + string "Data de expedicao"
+      + string "nome da mae"
+      + string "nome do pai"
+      + string senha
+      + string telefone
+      + string endereco
+    }
+
+    class Prestador {
+      + int id
+      + string nome
+      + string email
+      + string sobrenome
+      + string cpf
+      + string "data de nascimento"
+      + string RG
+      + string "Data de expedicao"
+      + string "nome da mae"
+      + string "nome do pai"
+      + string senha
+      + string telefone
+      + string endereco
+      + string status
+    }
+
+    class Servico {
+      + int id
+      + string descricao
+      + string status
+      + float valor
+    }
+
+    class Evidencia {
+      + int id
+      + string tipo
+      + string arquivo
+      + datetime dataEnvio
+    }
+
+    class Pagamento {
+      + int id
+      + float valor
+      + string status
+    }
+
+    class Reclamacao {
+      + int id
+      + string descricao
+      + string arquivo
+    }
+
+    class Sistema {
+      + List<Cliente|Prestador> usuarios
+      + List<Servico> servicos
+      + List<Pagamento> pagamentos
+      + List<Reclamacao> reclamacoes
+    }
+
+    %% Associações %%
+    Cliente   "1"    -- "0..*" Servico    : solicita
+    Prestador "1"    -- "0..*" Servico    : executa
+    Servico   "1"    -- "0..*" Evidencia  : gera
+    Servico   "1"    -- "1"    Pagamento  : possui
+    Cliente   "1"    -- "0..*" Reclamacao : abre
+    Servico   "1"    -- "0..1" Reclamacao : refere‑se
+    Sistema   "1"    -- "*"    Cliente    : usuarios
+    Sistema   "1"    -- "*"    Prestador  : usuarios
+    Sistema   "1"    -- "*"    Servico    : servicos
+    Sistema   "1"    -- "*"    Pagamento  : pagamentos
+    Sistema   "1"    -- "*"    Reclamacao : reclamacoes
+
