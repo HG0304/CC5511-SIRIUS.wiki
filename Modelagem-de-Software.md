@@ -98,17 +98,32 @@ A seguir, o diagrama de classes do domínio exibido via Mermaid:
 classDiagram
     class Cliente {
       + int id
-      + string nome
-      + string telefone
+      + string nomeCompleto
+      + string celular
       + string cpf
+      + string RG
+      + date dataNascimento
+      + date expedicaoRg
+      + string nomePai
+      + string nomeMae
+      + bool status
     }
 
     class Prestador {
       + int id
-      + string nome
-      + string telefone
+      + string nomeCompleto
+      + string celular
       + string cpf
-      + string status
+      + string RG
+      + date dataNascimento
+      + date expedicaoRg
+      + string nomePai
+      + string nomeMae
+      + bool status
+      + img foto3x4
+      + img comprovanteResidencia
+      + img comprovanteTrabalho
+      + string sexo
     }
 
     class Servico {
@@ -122,12 +137,14 @@ classDiagram
       + int id
       + string tipo
       + datetime dataEnvio
+      + img foto
+      + blob video
     }
 
     class Pagamento {
       + int id
       + float valor
-      + StatusPagamento status
+      + bool status
     }
 
     class Reclamacao {
@@ -139,8 +156,9 @@ classDiagram
     %% Associações de Domínio %%
     Cliente   "1"    -- "0..*" Servico    : solicita
     Prestador "1"    -- "0..*" Servico    : executa
-    Servico   "1"    -- "0..*" Evidencia  : gera
+    Servico   "1"    -- "1..*" Evidencia  : gera
     Servico   "1"    -- "1"    Pagamento  : possui
-    Servico   "1"    -- "0..1" Reclamacao : gera
+    Servico   "1"    -- "0..*" Reclamacao : gera
     Cliente   "1"    -- "0..*" Reclamacao : abre
+    Reclamacao "1"    -- "1..*" Evidencia  : possui
 
