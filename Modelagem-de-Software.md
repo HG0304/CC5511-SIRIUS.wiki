@@ -1,4 +1,4 @@
-## Caso de Uso 1: Cadastro de Clientes
+## Caso de Uso 1: Cadastrar Clientes
 - **Ator Principal:** Cliente
 - **Descrição:** O cliente realiza o cadastro no sistema, preenchendo seus dados pessoais e confirmando o número de celular.
 - **Fluxo Principal:**
@@ -16,7 +16,7 @@
 
 ---
 
-## Caso de Uso 2: Cadastro de Prestadores
+## Caso de Uso 2: Cadastrar Prestadores
 - **Ator Principal:** Prestador de Serviço
 - **Descrição:** O prestador realiza o cadastro no sistema, incluindo a verificação de antecedentes criminais e aptidão para o serviço.
 - **Fluxo Principal:**
@@ -32,7 +32,7 @@
 
 ---
 
-## Caso de Uso 3: Solicitação de Serviço
+## Caso de Uso 3: Solicitar Serviço
 - **Ator Principal:** Cliente
 - **Descrição:** O cliente solicita um serviço, preenchendo os detalhes e enviando informações adicionais.
 - **Fluxo Principal:**
@@ -51,7 +51,7 @@
 
 ---
 
-## Caso de Uso 4: Prestação de Serviço
+## Caso de Uso 4: Prestar Serviço
 - **Ator Principal:** Prestador de Serviço e Cliente
 - **Descrição:** O prestador realiza o serviço solicitado pelo cliente.
 - **Fluxo Principal:**
@@ -68,7 +68,7 @@
 
 ---
 
-## Caso de Uso 5: Reclamação e Verificação
+## Caso de Uso 5: Reclamar Falha
 - **Ator Principal:** Cliente
 - **Descrição:** O cliente abre uma reclamação caso o serviço não tenha sido realizado corretamente.
 - **Fluxo Principal:**
@@ -81,7 +81,7 @@
 
 ---
 
-## Caso de Uso 6: Avaliação do Serviço
+## Caso de Uso 6: Avaliar Serviço
 - **Ator Principal:** Cliente
 - **Descrição:** O cliente avalia o serviço após sua conclusão.
 - **Fluxo Principal:**
@@ -90,7 +90,7 @@
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-# Diagrama de Classes do Sistema
+# Diagrama de Classe e dominio do Sistema
 
 A seguir, o diagrama de classes do domínio exibido via Mermaid:
 
