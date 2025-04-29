@@ -162,3 +162,10 @@ classDiagram
     Cliente   "1"    -- "0..*" Reclamacao : abre
     Reclamacao "1"    -- "1..*" Evidencia  : possui
 
+``` 
+
+# Diagrama de caso de uso
+
+---
+
+![Cadastro_Cliente](https://github.com/HG0304/CC5511-ENG-DE-SOFTWARE/blob/main/Fluxogramas/Diagrama_de_caso_de_uso.png)
