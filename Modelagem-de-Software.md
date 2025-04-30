@@ -1,3 +1,9 @@
+# Diagrama de caso de uso
+
+---
+
+![Diagrama_casos_de_uso](https://raw.githubusercontent.com/HG0304/CC5511-SIRIUS/refs/heads/main/Fluxogramas/Diagrama_de_caso_de_uso.png)
+
 ## Caso de Uso 1: Cadastrar Clientes
 - **Ator Principal:** Cliente
 - **Descrição:** O cliente realiza o cadastro no sistema, preenchendo seus dados pessoais e confirmando o número de celular.
@@ -98,8 +104,6 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Diagrama de Classe e dominio do Sistema
 
-A seguir, o diagrama de classes do domínio exibido via Mermaid:
-
 ```mermaid
 classDiagram
     class Cliente {
@@ -170,14 +174,8 @@ classDiagram
 
 ``` 
 
-# Diagrama de caso de uso
-
----
-
-![Diagrama_casos_de_uso](https://raw.githubusercontent.com/HG0304/CC5511-SIRIUS/refs/heads/main/Fluxogramas/Diagrama_de_caso_de_uso.png)
-
-
 # Diagrama de Contexto
 
 ---
 ![Cadastro_Cliente](https://github.com/HG0304/CC5511-SIRIUS/blob/main/Fluxogramas/Diagrama_contexto.png)
+
