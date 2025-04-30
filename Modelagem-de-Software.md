@@ -20,12 +20,15 @@
 - **Ator Principal:** Prestador de Serviço
 - **Descrição:** O prestador realiza o cadastro no sistema, incluindo a verificação de antecedentes criminais e aptidão para o serviço.
 - **Fluxo Principal:**
-  1. O prestador preenche os dados necessários e serviços que deseja realizar.
-  2. O prestador envia os documentos provando aptidão para realizar os serviços.
-  3. O sistema verifica se os dados são válidos e únicos.
-  4. O sistema verifica antecedentes criminais.
-  5. Caso aprovado, o sistema verifica a aptidão para o serviço.
-  6. O sistema armazena os dados no banco de dados e finaliza o cadastro.
+  1. O prestadores insere o número de celular.
+  2. O sistema envia um SMS para confirmação.
+  3. O prestador confirma o número.
+  4. O prestador preenche os dados necessários e serviços que deseja realizar.
+  5. O prestador envia os documentos provando aptidão para realizar os serviços.
+  6. O sistema verifica se os dados são válidos e únicos.
+  7. O sistema verifica antecedentes criminais.
+  8. Caso aprovado, o sistema verifica a aptidão para o serviço.
+  9. O sistema armazena os dados no banco de dados e finaliza o cadastro.
 - **Fluxo Alternativo:**
   - Caso o prestador tenha antecedentes criminais, o cadastro é rejeitado.
   - Caso o prestador não seja apto para o serviço, o sistema solicita a alteração do serviço ou documentos.
