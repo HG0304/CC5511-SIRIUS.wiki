@@ -1,3 +1,8 @@
+# Diagrama de Contexto
+
+---
+![Cadastro_Cliente](https://github.com/HG0304/CC5511-SIRIUS/blob/main/Fluxogramas/Diagrama_contexto_final.png)
+
 # Diagrama de caso de uso
 
 ---
@@ -44,7 +49,7 @@
 ---
 
 ## Caso de Uso 3: Solicitar Serviço
-- **Ator Principal:** Cliente
+- **Ator Principal:** Cliente e Prestador
 - **Descrição:** O cliente solicita um serviço, preenchendo os detalhes e enviando informações adicionais.
 - **Fluxo Principal:**
   1. O cliente seleciona o serviço desejado.
@@ -172,8 +177,5 @@ classDiagram
 
 ``` 
 
-# Diagrama de Contexto
 
----
-![Cadastro_Cliente](https://github.com/HG0304/CC5511-SIRIUS/blob/main/Fluxogramas/Diagrama_contexto_final.png)
 
