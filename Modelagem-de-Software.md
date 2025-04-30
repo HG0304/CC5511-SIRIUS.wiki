@@ -15,8 +15,6 @@
   5. O sistema verifica se os dados são válidos e únicos.
   6. O sistema verifica antecedentes criminais.
   6. O sistema armazena os dados no banco de dados e finaliza o cadastro.
-- **Fluxo alternativo:**
-  - Caso o número de celular não seja confirmado, o cliente pode reenviar o SMS.
 - **Fluxo de Erro:**
   - Caso os dados sejam inválidos ou repetidos, o sistema exibe uma mensagem de erro.
   - Caso o usuário tenha antecedentes criminais o sistema impede a criação da conta 
