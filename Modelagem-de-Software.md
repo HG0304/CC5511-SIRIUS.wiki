@@ -73,7 +73,7 @@
   5. O prestador envia fotos/vídeos finais.
   6. O cliente verifica o sucesso do serviço.
   7. O sistema processa o pagamento e finaliza o serviço.
-- **Fluxo Alternativo:**
+- **Fluxo de Erro:**
   - Caso o serviço não coincida com a descrição, o sistema cancela o serviço e realiza o estorno.
 
 ---
