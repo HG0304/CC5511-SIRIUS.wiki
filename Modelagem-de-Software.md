@@ -9,10 +9,12 @@
   5. O sistema verifica se os dados são válidos e únicos.
   6. O sistema verifica antecedentes criminais.
   6. O sistema armazena os dados no banco de dados e finaliza o cadastro.
-- **Fluxo Alternativo:**
+- **Fluxo alternativo:**
+  - Caso o número de celular não seja confirmado, o cliente pode reenviar o SMS.
+- **Fluxo de Erro:**
   - Caso os dados sejam inválidos ou repetidos, o sistema exibe uma mensagem de erro.
   - Caso o usuário tenha antecedentes criminais o sistema impede a criação da conta 
-  - Caso o número de celular não seja confirmado, o cliente pode reenviar o SMS.
+
 
 ---
 
@@ -30,8 +32,10 @@
   8. Caso aprovado, o sistema verifica a aptidão para o serviço.
   9. O sistema armazena os dados no banco de dados e finaliza o cadastro.
 - **Fluxo Alternativo:**
-  - Caso o prestador tenha antecedentes criminais, o cadastro é rejeitado.
   - Caso o prestador não seja apto para o serviço, o sistema solicita a alteração do serviço ou documentos.
+- **Fluxo de Erro:**
+  - Caso o prestador tenha antecedentes criminais, o cadastro é rejeitado.
+  
 
 ---
 
@@ -67,7 +71,6 @@
   7. O sistema processa o pagamento e finaliza o serviço.
 - **Fluxo Alternativo:**
   - Caso o serviço não coincida com a descrição, o sistema cancela o serviço e realiza o estorno.
-  - Caso o serviço falhe, o cliente pode enviar evidências para reclamação.
 
 ---
 
