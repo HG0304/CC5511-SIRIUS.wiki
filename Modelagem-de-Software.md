@@ -79,7 +79,7 @@
 - **Descrição:** O cliente abre uma reclamação caso o serviço não tenha sido realizado corretamente.
 - **Fluxo Principal:**
   1. O cliente envia fotos/vídeos comprovando a falha.
-  2. O sistema verifica a validade da reclamação.
+  2. O administrador verifica a validade da reclamação.
   3. Caso válida, o sistema cancela o serviço, realiza o estorno e aplica indenização.
   4. Caso inválida, o sistema rejeita a reclamação.
 - **Fluxo Alternativo:**
