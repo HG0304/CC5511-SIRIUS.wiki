@@ -75,7 +75,7 @@
 ---
 
 ## Caso de Uso 5: Reclamar Falha
-- **Ator Principal:** Cliente e Prestador
+- **Ator Principal:** Cliente e Administrador
 - **Descrição:** O cliente abre uma reclamação caso o serviço não tenha sido realizado corretamente.
 - **Fluxo Principal:**
   1. O cliente envia fotos/vídeos comprovando a falha.
