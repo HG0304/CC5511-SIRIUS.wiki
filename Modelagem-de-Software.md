@@ -147,13 +147,15 @@ classDiagram
       + img comprovanteTrabalho
       + int nota
       + string sexo
+      + string localização atual
     }
 
     class Servico {
       + int id
       + string descricao
       + float valor
-      + StatusServico status
+      + status StatusServico
+      + string localização
     }
 
     class Evidencia {
