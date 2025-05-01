@@ -180,7 +180,7 @@ classDiagram
 
     %% Associações de Domínio %%
     Cliente   "1"    -- "0..*" Servico    : solicita
-    Cliente   "1"    -- "1*" Pagamento    : realiza
+    Cliente   "1"    -- "1" Pagamento    : realiza
     Prestador "1"    -- "0..*" Servico    : executa
     Servico   "1"    -- "1..*" Evidencia  : gera
     Servico   "1"    -- "1"    Pagamento  : possui
