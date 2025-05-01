@@ -40,10 +40,10 @@
   7. O sistema verifica antecedentes criminais.
   8. Caso aprovado, o sistema verifica a aptidão para o serviço.
   9. O sistema armazena os dados no banco de dados e finaliza o cadastro.
-- **Fluxo Alternativo:**
-  - Caso o prestador não seja apto para o serviço, o sistema solicita a alteração do serviço ou documentos.
 - **Fluxo de Erro:**
   - Caso o prestador tenha antecedentes criminais, o cadastro é rejeitado.
+  - Caso o prestador não seja apto para o serviço, o sistema solicita a alteração do serviço ou documentos.
+
   
 
 ---
@@ -90,10 +90,9 @@
   1. O cliente envia fotos/vídeos comprovando a falha.
   2. O administrador verifica a validade da reclamação.
   3. Caso válida, o sistema cancela o serviço, realiza o estorno e aplica indenização.
-  4. Caso inválida, o sistema rejeita a reclamação.
 - **Fluxo Alternativo:**
   - Caso a reclamação seja rejeitada, o cliente pode recorrer.
-
+  - Caso inválida, o sistema rejeita a reclamação.
 ---
 
 ## Caso de Uso 6: Avaliar Serviço
@@ -136,6 +135,7 @@ classDiagram
       + img foto3x4
       + img comprovanteResidencia
       + img comprovanteTrabalho
+      + int nota
       + string sexo
     }
 
