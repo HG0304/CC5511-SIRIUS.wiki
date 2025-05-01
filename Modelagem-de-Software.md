@@ -12,6 +12,7 @@
 ## Caso de Uso 1: Cadastrar Clientes
 - **Ator Principal:** Cliente
 - **Descrição:** O cliente realiza o cadastro no sistema, preenchendo seus dados pessoais e confirmando o número de celular.
+- **Pós-condição:** Cadastrar cliente no sistema.
 - **Fluxo Principal:**
   1. O cliente insere o número de celular.
   2. O sistema envia um SMS para confirmação.
@@ -30,6 +31,7 @@
 ## Caso de Uso 2: Cadastrar Prestadores
 - **Ator Principal:** Prestador de Serviço
 - **Descrição:** O prestador realiza o cadastro no sistema, incluindo a verificação de antecedentes criminais e aptidão para o serviço.
+- **Pós-condição:** Cadastrar prestador no sistema.
 - **Fluxo Principal:**
   1. O prestadores insere o número de celular.
   2. O sistema envia um SMS para confirmação.
@@ -52,6 +54,7 @@
 - **Ator Principal:** Cliente e Prestador
 - **Descrição:** O cliente solicita um serviço, preenchendo os detalhes e enviando informações adicionais.
 - **Pré-condição:** Cliente e prestador estarem logados.
+- **Pós-condição:** Inicio da realização do serviço.
 - **Fluxo Principal:**
   1. O cliente seleciona o serviço desejado.
   2. O cliente seleciona o nível de serviço que deseja
@@ -72,6 +75,7 @@
 - **Ator Principal:** Prestador de Serviço e Cliente
 - **Descrição:** O prestador realiza o serviço solicitado pelo cliente.
 - **Pré-condição:** Pagamento ser processado.
+- **Pós-condição:** Envio do pagamento.
 - **Fluxo Principal:**
   1. O prestador aceita o serviço e se dirige ao local.
   2. O sistema verifica se o serviço coincide com a descrição.
@@ -89,6 +93,7 @@
 - **Ator Principal:** Cliente e Administrador
 - **Descrição:** O cliente abre uma reclamação caso o serviço não tenha sido realizado corretamente.
 - **Pré-condição:** Serviço ter algum problema.
+- **Pós-condição:** Estorno ao cliente.
 - **Fluxo Principal:**
   1. O cliente envia fotos/vídeos comprovando a falha.
   2. O administrador verifica a validade da reclamação.
@@ -102,6 +107,7 @@
 - **Ator Principal:** Cliente
 - **Descrição:** O cliente avalia o serviço após sua conclusão.
 - **Pré-condição:** Serviço ser realizado.
+- **Pós-condição:** Atualizar nota do prestador.
 - **Fluxo Principal:**
   1. O cliente avalia o prestador com base na qualidade do serviço.
   2. O sistema armazena a avaliação e atualiza a reputação do prestador.
