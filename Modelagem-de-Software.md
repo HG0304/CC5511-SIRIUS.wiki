@@ -51,7 +51,7 @@
 ## Caso de Uso 3: Solicitar Serviço
 - **Ator Principal:** Cliente e Prestador
 - **Descrição:** O cliente solicita um serviço, preenchendo os detalhes e enviando informações adicionais.
-- **Pré-condição** Cliente e prestador estarem logados.
+- **Pré-condição:** Cliente e prestador estarem logados.
 - **Fluxo Principal:**
   1. O cliente seleciona o serviço desejado.
   2. O cliente seleciona o nível de serviço que deseja
@@ -71,7 +71,7 @@
 ## Caso de Uso 4: Prestar Serviço
 - **Ator Principal:** Prestador de Serviço e Cliente
 - **Descrição:** O prestador realiza o serviço solicitado pelo cliente.
-- **Pré-condição** Pagamento ser processado.
+- **Pré-condição:** Pagamento ser processado.
 - **Fluxo Principal:**
   1. O prestador aceita o serviço e se dirige ao local.
   2. O sistema verifica se o serviço coincide com a descrição.
@@ -88,7 +88,7 @@
 ## Caso de Uso 5: Reclamar Falha
 - **Ator Principal:** Cliente e Administrador
 - **Descrição:** O cliente abre uma reclamação caso o serviço não tenha sido realizado corretamente.
-- **Pré-condição** Serviço ter algum problema.
+- **Pré-condição:** Serviço ter algum problema.
 - **Fluxo Principal:**
   1. O cliente envia fotos/vídeos comprovando a falha.
   2. O administrador verifica a validade da reclamação.
@@ -101,7 +101,7 @@
 ## Caso de Uso 6: Avaliar Serviço
 - **Ator Principal:** Cliente
 - **Descrição:** O cliente avalia o serviço após sua conclusão.
-- **Pré-condição** Serviço ser realizado.
+- **Pré-condição:** Serviço ser realizado.
 - **Fluxo Principal:**
   1. O cliente avalia o prestador com base na qualidade do serviço.
   2. O sistema armazena a avaliação e atualiza a reputação do prestador.
