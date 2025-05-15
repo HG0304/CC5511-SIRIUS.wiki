@@ -1,6 +1,12 @@
 # Projeto de Arquitetura de Software
 
-## 1. Escolha dos Padrões Arquiteturais
+
+## 1. Objetivo do Documento
+
+Este documento tem como objetivo apresentar o projeto de arquitetura de software para o sistema proposto, detalhando as escolhas arquiteturais, a estrutura dos componentes, os principais serviços e a relação entre a arquitetura adotada e os requisitos não funcionais do sistema. O intuito é garantir que a solução atenda de forma robusta, escalável e segura às necessidades funcionais e não funcionais identificadas durante a análise dos requisitos.
+
+
+## 2. Escolha dos Padrões Arquiteturais
 
 Optamos por uma combinação de **Arquitetura em Camadas** e **Microserviços**.
 
@@ -14,7 +20,7 @@ Optamos por uma combinação de **Arquitetura em Camadas** e **Microserviços**.
     - Permite escalar serviços críticos (como processamento financeiro, autenticação e notificações) de forma independente.
     - Reduz o impacto de uma falha, já que cada serviço opera de forma isolada, contribuindo para maior resiliência do sistema.
 
-## 2. Projeto de Arquitetura
+## 3. Projeto de Arquitetura
 
 Este projeto foi elaborado com base nas informações dos requisitos e modelos presentes nos arquivos:
 - [RequisitosdeSoftwareeProtótipos.md](c:\Users\Pedro%20Satoru\OneDrive\Área%20de%20Trabalho\clone\RequisitosdeSoftwareeProtótipos.md)
@@ -97,9 +103,9 @@ graph TD;
     G & I --> L["Persistência (Banco de Dados)"];
 ````
 
-## 3. Requisitos Não Funcionais
+## 4. Requisitos Não Funcionais
 
-Baseando-nos em [RequisitosdeSoftwareeProtótipos.md](c:\Users\Pedro%20Satoru\OneDrive\Área%20de%20Trabalho\clone\RequisitosdeSoftwareeProtótipos.md), os seguintes requisitos não funcionais são contemplados:
+Os seguintes requisitos não funcionais são contemplados:
 
 - **Performance:**  
   - Respostas rápidas e idealmente em tempo real para envio e consulta de solicitações.
@@ -124,7 +130,7 @@ Baseando-nos em [RequisitosdeSoftwareeProtótipos.md](c:\Users\Pedro%20Satoru\On
   - Monitoramento contínuo para rápida identificação e resolução de problemas.
   - Planos de backup e manutenção para garantir a continuidade do serviço.
 
-## 4. Conclusão
+## 5. Conclusão
 
 A combinação da Arquitetura em Camadas com Microserviços permite isolar as responsabilidades, facilitando a manutenção, escalabilidade e a evolução do sistema. A separação dos serviços críticos (como autenticação, processamento de pagamento e notificações) em componentes independentes possibilita:
 
