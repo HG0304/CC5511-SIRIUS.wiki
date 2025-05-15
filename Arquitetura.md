@@ -29,6 +29,10 @@ Este projeto foi elaborado com base nas informações dos requisitos e modelos p
 
 ### Componentes e Camadas
 
+
+![MicroServicoUpdate](https://github.com/user-attachments/assets/879fb444-4c44-419f-9cf6-f09bf5527013)
+
+
 1. **Camada de Apresentação (Frontend)**
    - **Componentes:**  
      - Interface Mobile.
